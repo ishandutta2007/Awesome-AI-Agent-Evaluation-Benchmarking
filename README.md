@@ -144,10 +144,12 @@ A curated list of the best open-source AI agent evaluation & benchmarking framew
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The LLM observability and AI agent evaluation market is valued at roughly **$2.69B–$3.31B in 2026** (up from ~$1.97B–$2.71B in 2025) and is projected to reach **$9.26B by 2030** (~36% CAGR). The sector is **highly fragmented**, with AI-native evaluation startups, traditional APM giants, and cloud/MLOps platforms competing across tracing, automated evals, and guardrails—though strategic M&A consolidation is beginning to accelerate.
 
-* [Databricks Mosaic AI Agent Evaluation](https://databricks.com) - Enterprise evaluation framework integrated into Databricks MLflow and Unity Catalog offering proprietary AI judges, human review apps, and root-cause quality diagnostics.
-
-* [Braintrust](https://braintrust.dev) - End-to-end AI evaluation, prompt playground, and observability platform enabling teams to score agent traces, manage golden datasets, and gate CI/CD deployments.
-
-* [LangSmith](https://langchain.com) - Unified DevOps platform for LangChain and custom agents featuring trace debugging, online/offline evaluation datasets, annotation queues, and prompt testing.
+| Platform | Description | Pricing | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Databricks Mosaic AI Agent Evaluation](https://databricks.com) | Enterprise evaluation framework integrated into Databricks MLflow and Unity Catalog offering proprietary AI judges, human review apps, and root-cause quality diagnostics. | Starts at **$0.07/DBU** (Foundation Model Serving) to **$0.40–$0.55+/DBU** (interactive ML/fine-tuning) | **Free Edition** (forever, no credit card): limited notebook, Spark, and lightweight data science quotas; cloud trials rely on AWS/Azure/GCP credits | **$190B valuation** ($7B ARR) |
+| [LangSmith](https://langchain.com) | Unified DevOps platform for LangChain and custom agents featuring trace debugging, online/offline evaluation datasets, annotation queues, and prompt testing. | **Plus:** **$39/seat/month** (includes 10,000 base traces/mo; overages $2.50/1k base traces) | **Developer Plan** (forever): **1 seat**, **5,000 base traces/month**, **14-day** trace retention | **$3B valuation** (LangChain Series C) |
+| [Braintrust](https://braintrust.dev) | End-to-end AI evaluation, prompt playground, and observability platform enabling teams to score agent traces, manage golden datasets, and gate CI/CD deployments. | **Pro:** **$249/month** (includes 5 GB data, 50,000 scores/mo, $100 gateway credits) | **Starter Plan** (forever): **1 GB/month** processed data, **10,000 scores/month**, **14-day** retention, **$10/month** gateway credits, 1 human-review scorer/project | **$800M valuation** (Series B) |
