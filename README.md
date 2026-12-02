@@ -33,7 +33,7 @@ Whether you are building autonomous coding agents, multi-step tool-calling workf
 
 ## 🛠️ Open-Source Software
 
-*(All repositories below are sorted by GitHub Stars_Count, descending.)*
+*(All repositories below are sorted by GitHub_Stars_Count, descending.)*
 
 ### ⚖️ Agent & LLM Evaluation Frameworks (LLM-as-a-Judge & Trajectory Evals)
 
